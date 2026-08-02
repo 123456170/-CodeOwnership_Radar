@@ -1,0 +1,10 @@
+streamlit
+pydriller
+pandas
+numpy
+scipy
+networkx
+plotly
+gitpython
+matplotlib
+squarify
